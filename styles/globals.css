@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  --pc-primary: #059669; /* emerald-600 */
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  background-color: rgb(250 250 250);
+}
+
+
